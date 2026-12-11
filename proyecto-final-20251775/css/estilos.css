@@ -1,0 +1,338 @@
+/*ESTO ES PARA ORGANIZARME MÁS, HOLA JAJIJI*/
+/*SELECTORES SOLAMENTE*/
+body {
+    background-color: #ffffff;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+header {
+    background-color: #6C402E;
+    border-bottom: 1px solid #3B190B;
+}
+
+footer {
+    background-color: #3B190B;
+    color: #ffffff;
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 6px 10px;
+}
+
+header nav a:hover {
+    color: #3B190B;
+}
+
+h1, h2, h3 {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+}
+
+/*CLASES SOLAMENTE*/
+
+.hero {
+    position: relative;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.herocontent {
+    position: absolute;
+    top: 50%;
+    left: 35%;
+    transform: translateY(-45%);
+    width: 52%;
+    color: #ffffff;
+}
+
+.herocontent h2 {
+    font-size: 2.2rem;
+    line-height: 1.15;
+    margin-bottom: 10px;
+}
+
+.herocontent p {
+    font-size: 1.05rem;
+    line-height: 1.35;
+    margin-bottom: 0;
+}
+
+/*PÁG. INICIO*/
+
+.principaldestacados {
+    color: #3B190B;
+}
+
+.seccionindividual {
+    background-image: url(../Img/kfe_patron.png);
+    position: relative;
+    text-align: center;
+    border: 1px solid #542f20;
+    background-color: #D3AE87;
+    border-radius: 20px;
+    color: #3B190B;
+    padding: 24px 20px 70px 20px;
+    box-sizing: border-box;
+}
+
+.seccionindividual:hover {
+    background-image: url(../Img/kfe_patron2.png);
+    transform: translateY(-4px);
+    background-color: #805342;
+    color: #ffffff;
+    border: 1px solid #542f20;
+}
+
+.botonseccion {
+    background-color: #3B190B;
+    color: #D3AE87;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.botonseccion:hover {
+    color: #ffffff;
+    background-color: #D3AE87;
+    font-weight: bold;
+    padding: 10px;
+    border: 1px solid #ffffff;
+}
+
+/*PÁG. NOSOTROS*/
+
+.sobrenosotros {
+    background: linear-gradient(to bottom, #ffffff, #faede7);
+    border: 1px solid #542f20;
+    border-radius: 20px;
+    padding: 25px;
+    box-sizing: border-box;
+    color: #3B190B;
+}
+
+.sobrenosotros h1 {
+    color: #3B190B;
+    margin-bottom: 14px;
+}
+
+.sobrenosotros h2 {
+    color: #3B190B;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.sobrenosotros h3 {
+    color: #3B190B;
+    margin-top: 16px;
+}
+
+.tablagatitos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 14px;
+    background-color: #ffffff;
+}
+
+.tablagatitos th {
+    background-color: #6C402E;
+    color: #ffffff;
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #3B190B;
+}
+
+.tablagatitos td {
+    padding: 10px 12px;
+    border: 1px solid #3B190B;
+    color: #3B190B;
+}
+
+.tablagatitos tbody tr:nth-child(even) {
+    background-color: #D3AE87;
+}
+
+.tablagatitos td.cfoto {
+    padding: 0;
+    width: 90px;
+    height: 90px;
+}
+
+.tablafoto {
+    width: 100%;
+    height: 100%;
+    min-height: 90px;
+    object-fit: cover;
+    border-radius: 0;
+    display: block;
+}
+
+.asidecontent {
+    background-image: url(../Img/kfe_patron2.png);
+    background-color: #6C402E;
+    color: #ffffff;
+    border: 1px solid #3B190B;
+    border-radius: 20px;
+    padding: 24px 20px;
+    box-sizing: border-box;
+}
+
+.asidecontent h2, h3 {
+    color: #3B190B;
+}
+
+.botonaside {
+    background-color: #3B190B;
+    color: #D3AE87;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.botonaside:hover {
+    color: #ffffff;
+    background-color: #D3AE87;
+    padding: 10px;
+    border: 1px solid #ffffff;
+}
+
+/*PÁG. MENÚ*/
+
+.menutarjeta {
+    background-image: url(../Img/kfe_patron2.png);
+    background-color: #805342;
+    border: 1px solid #542f20;
+    border-radius: 20px;
+    color: #ffffff;
+    overflow-wrap: break-word;
+}
+
+.menutarjeta:hover {
+    background-image: url(../Img/kfe_patron.png);
+    transform: translateY(-5px);
+    border: 1px solid #542f20;
+    background-color: #D3AE87;
+    border-radius: 20px;
+    color: #3B190B;
+}
+
+.menutarjeta img {
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    display: block;
+    margin: 0 auto 12px auto;
+    border-radius: 10px;
+}
+
+.seccionmenu {
+    background: linear-gradient(to bottom, #ffffff, #faede7);
+    padding: 20px 40px 0px 40px;
+    border: 1px solid #3B190B;
+    border-radius: 20px;
+}
+
+.menuboton {
+    background-color: #3B190B;
+    color: #D3AE87;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px;
+
+}
+
+.menuboton:hover {
+    color: #ffffff;
+    background-color: #D3AE87;
+    padding: 10px;
+    border: 1px solid #ffffff;
+}
+
+/*PÁG. CONTACTO*/
+
+.seccioncontacto {
+    background: linear-gradient(to bottom, #ffffff, #faede7);
+    padding: 5px 20px;
+    border: 1px solid #3B190B;
+    border-radius: 10px;
+}
+
+.seccioncontacto h2,h3 {
+    color: #3B190B;
+}
+
+.addresses a {
+    color: #6C402E;
+}
+
+.addresses a:hover {
+    font-style: italic;
+}
+
+.enlacesredes~a {
+    color: #6C402E;
+    padding: 2px;
+
+}
+
+.enlacesredes~a:hover {
+    font-style: italic;
+}
+
+/*ID'S SOLAMENTE*/
+
+/*PÁG. NOSOTROS*/
+
+#listanosotros li,
+#listanormas li {
+    margin-bottom: 8px;
+}
+/*PÁG. MENÚ no hay creo*/
+
+
+/*CONFIGURACIÓN PARA PANTALLAS DE CELULARES PQ EL TEXTO SE SALÍA DEL HERO*/
+@media (max-width: 768px) {
+    .herocontent {
+        left: 44%;
+        width: 50%;
+        padding: 6px 8px;
+        border-radius: 6px;
+    }
+
+    .herocontent h2 {
+        font-size: 13px;
+        line-height: 1.1;
+        margin-bottom: 4px;
+    }
+
+    .herocontent p {
+        font-size: 9px;
+        line-height: 1.2;
+        margin-bottom: 0;
+    }
+}
